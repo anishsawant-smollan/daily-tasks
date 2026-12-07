@@ -1,0 +1,36 @@
+04 December 2026
+
+- iOS Sync functionality presentation by Rohit, Pravin
+- SSL issue debug, test adding multiple certificate pins in Retrofit
+- Sprint Retro call
+- Github session
+
+
+03 December 2026
+
+- Daily Standup
+- Test fixes for Total Not Calculated for Last Parent Question When One or More Child Questions Are Not Displayed
+- Digital Bread book discussion for UAT points(Linear SOS)
+- Debug, fix and test Action Required Pop-up Not Triggered After Saving Score 0 (Linear SOS)
+- Changes in total x own validation to show error message in case only one of total/own control exists or multiple total controls exist
+- Dev connect meet
+
+
+02 December 2026
+
+- Debug and root cause analysis Days Cover Factor Not Auto-Populating in Digital Bread Book
+- Debug and root cause analysis App unexpectedly redirects to the task screen while completing the task in last store
+- Fix java.lang.IllegalStateException at com.smollan.smart3.converters.Converters.toRecentTransactionsProductSurveyJsonListOfList
+- Review and test fix for java.lang.RuntimeException at com.smollan.smart3.ui.base.BaseActivity.scheduleMidnightAlarm
+- Merge Android branches
+
+
+01 December 2026
+
+- Daily Standup
+- Digital Bread book discussion and debug for UAT points
+- Linear SOS bug with Configuration error popup shown when dependency questions are hidden
+- Linear SOS for allowing default 0 value for additions and multiplications
+- Team connect
+- SOS Parity check
+- Android branches merging and tracker update
